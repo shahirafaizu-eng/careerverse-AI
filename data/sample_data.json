@@ -1,0 +1,49 @@
+{
+  "career_paths": [
+    {
+      "name": "Software Developer",
+      "description": "Build web, mobile, or backend applications using programming skills.",
+      "skills": ["Python", "JavaScript", "Databases", "APIs"],
+      "projects": ["Portfolio Website", "Task Manager App", "API Integration Project"]
+    },
+    {
+      "name": "Data Analyst",
+      "description": "Analyze data sets and build dashboards to support business decisions.",
+      "skills": ["Excel", "SQL", "Python", "Data Visualization"],
+      "projects": ["Sales Dashboard", "Customer Analysis Report", "Data Cleaning Automation"]
+    }
+  ],
+  "roadmap": [
+    {"title": "Fundamentals", "items": ["Learn HTML/CSS", "Learn Python basics", "Practice problem solving"]},
+    {"title": "Intermediate", "items": ["Build projects", "Learn databases", "Study algorithms"]},
+    {"title": "Advanced", "items": ["Prepare for interviews", "Optimize resume", "Work on open-source"]}
+  ],
+  "projects": [
+    {"title": "Portfolio Website", "description": "Create a personal portfolio site showcasing your skills and projects."},
+    {"title": "Interview Prep Tracker", "description": "Build an app to track interview questions and progress."}
+  ],
+  "tracker": {
+    "technologies": [
+      {"name": "HTML", "progress": 80},
+      {"name": "Python", "progress": 70},
+      {"name": "React", "progress": 40}
+    ]
+  },
+  "resume": {
+    "headline": "Aspiring software professional with project experience and strong academic foundation.",
+    "sections": [
+      {"title": "Education", "content": "BSc Computer Science, GPA 3.7"},
+      {"title": "Skills", "content": "Python, JavaScript, SQL, Flask, Git"}
+    ]
+  },
+  "analytics": {
+    "goals_completed": 5,
+    "hours_studied": 120,
+    "projects_completed": 3
+  },
+  "achievements": [
+    {"title": "First Project", "description": "Completed your first portfolio project by building a hands-on milestone application."},
+    {"title": "Roadmap Milestone", "description": "Reached the intermediate learning milestone with practical exercises and real-world project practice."},
+    {"title": "Interview Prep Ready", "description": "Prepared with focused interview questions and review drills for stronger placement readiness."}
+  ]
+}
